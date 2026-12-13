@@ -1,6 +1,6 @@
 # Source
 
 - **Repo:** https://github.com/blader/humanizer
-- **Commit:** a32f24407364c74c812b43c15926d638bee1e072
+- **Commit:** a7d8ee075f06e624024beac0d4485b179a5e16ab
 - **Added:** 2026-08-02T18:49:09Z
-- **Updated:** 2026-12-06T06:02:59Z
+- **Updated:** 2026-12-13T11:54:52Z
